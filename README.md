@@ -20,18 +20,6 @@ The protocol is based on Liu & King (1997), *"Implementing Coherence in Sectored
 | `true-sharing` | 9,323,857,500 | 9,341,860,000 | ~0% |
 | `no-false-sharing` | 1,809,361,500 | 1,811,256,000 | ~0% |
 
-See [`docs/results.md`](docs/results.md) for the full comparison.
-
----
-
-## Documentation
-
-| Document | Description |
-|---|---|
-| [`docs/design_implementation.md`](docs/design_implementation.md) | Full protocol design, state machines, transition tables, end-to-end message traces, and performance analysis |
-| [`docs/results.md`](docs/results.md) | Benchmark results comparing MESI vs FS-MESI across all 7 workloads |
-| `docs/sectored_caches.pdf` | Liu & King 1997 reference paper |
-
 ---
 
 ## Setup
