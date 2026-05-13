@@ -1,0 +1,7 @@
+.gem5docker_cache
+.vscode/
+memory/
+build/
+.log
+logs/
+.ccache-gem5/docs/

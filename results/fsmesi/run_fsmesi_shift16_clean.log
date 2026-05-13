@@ -1,0 +1,390 @@
+========================================================
+==> Running: false-sharing (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/false-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/false-sharing --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:27:35
+gem5 executing on 881622ef8233, pid 11
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/false-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/false-sharing --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Starting address of array: 0x4c7bc0
+Address of loop_count var: 0x4c7b80
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+thread 0 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 1 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 2 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 3 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+Time to completion: 0.001734 seconds
+Exiting @ tick 2101929000 because exiting with last active thread context
+
+========================================================
+==> Running: false-sharing-two-threads (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/false-sharing-two-threads-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/false-sharing-two-threads --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:27:59
+gem5 executing on 881622ef8233, pid 23
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/false-sharing-two-threads-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/false-sharing-two-threads --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Cache line base : 0x4c8b80
+loop_count      : 65536
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+thread 0 -> array[0] (byte 0, subblock 0)
+thread 1 -> array[4] (byte 16, subblock 1)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+All values correct.
+FS_SUBBLOCK_RESULT=PASS
+Exiting @ tick 1831148000 because exiting with last active thread context
+
+========================================================
+==> Running: no-false-sharing (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/no-false-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/no-false-sharing --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:28:12
+gem5 executing on 881622ef8233, pid 35
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/no-false-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/no-false-sharing --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Starting address of array without FS : 0x4c7bc0 
+Address of loop_count var: 0x4c7b80
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+thread 0 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 1 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 2 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+thread 3 output 65536
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+Time to completion: 0.001799 seconds
+Exiting @ tick 2169374500 because exiting with last active thread context
+
+========================================================
+==> Running: subblock-readmostly (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/subblock-readmostly-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/subblock-readmostly --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:28:34
+gem5 executing on 881622ef8233, pid 47
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/subblock-readmostly-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/subblock-readmostly --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Cache line base : 0x4c8b80
+writer slot     : shared_line[0] @ 0x4c8b80
+reader slots    : shared_line[8] @ 0x4c8ba0, shared_line[12] @ 0x4c8bb0
+loop_count      : 65536
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+All values correct. reader sinks: 56294995329024 0 0
+Exiting @ tick 1959077000 because exiting with last active thread context
+
+========================================================
+==> Running: true-sharing (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/true-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/true-sharing --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:28:52
+gem5 executing on 881622ef8233, pid 59
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/true-sharing-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/true-sharing --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Starting address of TS_SharedVar :0x4c7bc0 
+Address of loop count var: 0x4c7b80 
+Address of lock var: 0x4c7c00 
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+Exiting @ tick 9341860000 because exiting with last active thread context
+
+========================================================
+==> Running: fs-ts-diffline (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/fs-ts-diffline-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/fs-ts-diffline --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:29:27
+gem5 executing on 881622ef8233, pid 71
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/fs-ts-diffline-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/fs-ts-diffline --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+Starting address of array with FS : 0x4c7bc0 
+Starting address of TS_SharedVar :0x4c7c00 
+Address of loop_count variable:0x4c7b80
+Address of lock variable:0x4c7c40
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+Exiting @ tick 10599525000 because exiting with last active thread context
+
+========================================================
+==> Running: fs-ts-sameline (loop_shift=16) [FS_MESI_Two_Level]
+========================================================
+==> Running: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/fs-ts-sameline-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/fs-ts-sameline --options=16
+
+warn: The se.py script is deprecated. It will be removed in future releases of  gem5.
+warn: Directory_Controller is deprecated. Use FS_MESI_Two_Level_Directory_Controller instead
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (4096 Mbytes)
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 25.1.0.0
+gem5 compiled May  3 2026 02:35:57
+gem5 started May  3 2026 04:30:34
+gem5 executing on 881622ef8233, pid 83
+command line: /GEM5/gem5/build/X86_FS_MESI/gem5.opt --outdir=/GEM5/results/fsmesi/fs-ts-sameline-shift16-clean /GEM5/gem5/configs/deprecated/example/se.py --ruby --num-cpus=5 --cacheline_size=64 --cpu-type=X86TimingSimpleCPU --mem-size=4GiB --l1d_size=32KiB --l1d_assoc=8 --l1i_size=32KiB --l1i_assoc=8 --l2_size=16MiB --l2_assoc=16 --num-l2caches=1 --num-dirs=1 --cmd=/GEM5/benchmarks/build/bin/fs-ts-sameline --options=16
+
+info: Standard input is not a terminal, disabling listeners.
+**** REAL SIMULATION ****
+src/mem/ruby/system/Sequencer.cc:707: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+shared_var  addr: 0x4c8b80 (sector 0)
+FS_SLOT(0)  addr: 0x4c8b90 (sector 1)
+FS_SLOT(1)  addr: 0x4c8ba0 (sector 2)
+FS_SLOT(2)  addr: 0x4c8bb0 (sector 3)
+loop_count      : 65536
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+Time to completion: 0.006359 seconds
+All values correct.
+FS_SUBBLOCK_RESULT=PASS
+Exiting @ tick 6733968500 because exiting with last active thread context
+
+==> All benchmarks done. Results in /GEM5/results/fsmesi/
